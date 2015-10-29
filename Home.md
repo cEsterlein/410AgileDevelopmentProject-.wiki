@@ -7,7 +7,6 @@ These are the packages within the project.
 * [[resources|resources-ref]]
 
 ### agilenlp
-##### Description
 This is the main package. Here you will write the code that correlates directly to the main program.
 
 ### agilenlp.TestHarness
