@@ -4,11 +4,18 @@ Each developer can feel free to do whatever they so desire within main.  Just be
 
 
 Example:
+
 package agilenlp.TestHarness;
 
+
 public class TestHarness {
+
     public static void main(String[] args) {
+
         //feel free to write your own test harness and run it from here
+
         TestDataLoader.run();
+
     }    
+
 }
