@@ -13,4 +13,9 @@ Miller Ridgeway - miller.ridgeway@western.edu
 Katherine Spalding - katherine.spalding@western.edu  
 Barry Doyle - bdoyle@nvidia.com  
 Quinn Bryant - quinn.bryant@western.edu  
+Katherine Spalding - katherine.spalding@western.edu
+Samuel Kajiwara -
+Ryan Winke - 
+
+
 
