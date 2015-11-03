@@ -1,5 +1,6 @@
 # 410 Agile Development Wiki  
-Here is everyone's emails: [[List Of Emails|List Of Emails]]
+### Class Emails
+[[List Of Emails|List Of Emails]]
 ### Comment Template
     /***************************************************************************
     * function(param 1, param 2)
