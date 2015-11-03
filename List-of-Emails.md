@@ -8,4 +8,9 @@ Chris Esterlein - christopher.a.esterlein@western.edu
 Rob Wilbanks - robert.wilbanks@western.edu  
 Lucas Wood - lucas.wood@western.edu  
 Jaden Terry - jaden.terry@western.edu  
+Jay Peterson - jay.peterson@western.edu  
+Miller Ridgeway - miller.ridgeway@western.edu
+Katherine Spalding - katherine.spalding@western.edu
+Barry 
+Quinn Bryant - quinn.bryant@western.edu
 
