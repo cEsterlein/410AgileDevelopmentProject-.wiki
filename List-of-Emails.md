@@ -11,6 +11,6 @@ Jaden Terry - jaden.terry@western.edu
 Jay Peterson - jay.peterson@western.edu  
 Miller Ridgeway - miller.ridgeway@western.edu  
 Katherine Spalding - katherine.spalding@western.edu  
-Barry 
+Barry Doyle - bdoyle@nvidia.com  
 Quinn Bryant - quinn.bryant@western.edu  
 
