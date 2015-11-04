@@ -9,6 +9,7 @@ Welcome to the 410AgileDevelopmentProject- wiki!
 **Tokenization** - break up words into tokens
 
 **POS tagging** -  tag words with their parts of speech (some of this is done by the tokenizer, but another class should figure out the unknown types based on the types of words around it)
+* http://partofspeech.org/
 
 **Named entity recognition** - determine if proper nouns are people, places, or movie titles
 
