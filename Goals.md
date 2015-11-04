@@ -1,6 +1,12 @@
 Welcome to the 410AgileDevelopmentProject- wiki!
 
-# **Goals:**
+## **Goals:**
+
+**Question answering**
+
+*   _Natural language understanding_ - break down questions and synopses into their grammatical structures to gain      knowledge about the relationship between the words
+
+*   _Natural language generation_ - generate grammatically correct knowledge from relationships
 
 **Automatic summation** - Movie class, character class, hash tables 
 
@@ -13,8 +19,3 @@ Welcome to the 410AgileDevelopmentProject- wiki!
 **Named entity recognition** - determine if proper nouns are people, places, or movie titles
 
 
-**Question answering**
-
-*   _Natural language understanding_ - break down questions and synopses into their grammatical structures to gain      knowledge about the relationship between the words
-
-*   _Natural language generation_ - generate grammatically correct knowledge from relationships
