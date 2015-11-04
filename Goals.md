@@ -12,6 +12,8 @@ Welcome to the 410AgileDevelopmentProject- wiki!
 
 **Named entity recognition** - determine if proper nouns are people, places, or movie titles
 
+**Information retrieval** - after we know what the question structure was, and the proper nouns it is asking about, we will need to get the knowledge we need from from our database of facts 
+
 **Question answering**
 
 *   _Natural language understanding_ - break down questions and synopses into their grammatical structures to gain      knowledge about the relationship between the words
