@@ -1,6 +1,7 @@
 Welcome to the 410AgileDevelopmentProject- wiki!
 
 Goals:
+
 Automatic summation - Movie class, character class, hash tables 
 
 Relationship extraction - use the summary to glean facts based on relationships between nouns, verbs, and adjectives
