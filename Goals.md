@@ -14,6 +14,7 @@ Welcome to the 410AgileDevelopmentProject- wiki!
 
 
 **Question answering**
+
   _Natural language understanding_ - break down questions and synopses into their grammatical structures to gain      knowledge about the relationship between the words
 
   _Natural language generation_ - generate grammatically correct knowledge from relationships
