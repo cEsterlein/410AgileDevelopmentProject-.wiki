@@ -1,6 +1,6 @@
 Welcome to the 410AgileDevelopmentProject- wiki!
 
-**Goals:**
+# **Goals:**
 
 **Automatic summation** - Movie class, character class, hash tables 
 
